@@ -1,0 +1,46 @@
+
+body 
+{
+  background: url("img/fond.jpg") fixed no-repeat;
+  background-size: 80%;
+  background-color: black;
+  color: white;
+}
+/* ________________________________________________________________________________________________________*/
+
+/* ________________________________________________________________________________________________________*/
+#presentation p
+{
+  font-size: 1em;
+}
+/* ________________________________________________________________________________________________________*/
+#presentation ul 
+{
+  text-align:left;
+  font-size:100%;
+  font-family:'Times New Roman', Times, serif;
+  font-style: italic;
+  list-style-type: "\265F";
+  margin-left: 5cm; 
+}
+/* ________________________________________________________________________________________________________*/
+#ligne 
+{
+  color: white
+}
+#navigation ul 
+{
+  list-style-type: "\02656"; 
+  display: flex;
+  justify-content : space-around;
+  font-family: 'permanent_markerregular';
+}
+#navigation a
+{
+  text-decoration:underline;
+  color:white;
+}
+#navigation ul li a:hover 
+{
+  color:rgb(206, 102, 102);
+}

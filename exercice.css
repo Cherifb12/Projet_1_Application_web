@@ -1,0 +1,82 @@
+body 
+{
+    background-image: url("img/white-and-gray-color-wood-texture-surface(1).jpg");
+    background-size: 100%;
+    color: black;
+}
+#navigation ul 
+{
+  list-style-type: "\02656"; 
+  display: flex;
+  justify-content : space-around;
+  font-family: 'permanent_markerregular';
+}
+#navigation a
+{
+  text-decoration:underline;
+  color:black;
+}
+#navigation ul li a:hover 
+{
+  color:rgb(206, 102, 102);
+}
+#titre2 h1
+{
+    font-family:impact;
+    font-style:oblique;
+}
+#ouvertures h2
+{
+    text-decoration:underline;
+}
+
+#ouvertures img 
+{
+    align-items: center;
+    margin-left: 40%;
+}
+#milieudepartie h2
+{
+    text-decoration:underline;
+}
+
+#milieudepartie img 
+{ 
+    align-items: center;
+    margin-left: 40%;
+}
+#finales h2
+{
+    text-decoration:underline;
+}
+
+#finales img
+{
+    align-items: center;
+    margin-left: 40%;
+}
+
+#ouvertures h2
+{
+    font-size: 2.5em;
+}
+#ouvertures h4
+{
+    font-size: 1.5em;
+}
+#milieudepartie h2
+{
+    font-size: 2.5em;
+}
+#milieudepartie h4 
+{
+    font-size: 1.5em;
+}
+#finales h2
+{
+    font-size: 2.5em;
+}
+#finales h4
+{
+    font-size: 1.5em;
+}

@@ -1,0 +1,86 @@
+body 
+{
+  background-image: url("img/white-and-gray-color-wood-texture-surface(1).jpg") ;
+  background-size: 100%;
+  color: rgb(0, 0, 0);
+  
+}
+#navigation ul 
+{
+  list-style-type: "\02656"; 
+  display: flex;
+  justify-content : space-around;
+  font-family: 'permanent_markerregular';
+}
+#navigation a
+{
+  text-decoration:underline;
+  color:black;
+}
+#navigation ul li a:hover 
+{
+  color:rgb(206, 102, 102);
+}
+
+#partiecelebre img
+{
+  align-items: center;
+  width: 20%
+}
+#partie1
+{
+  box-shadow: 0px 0px 10px black;
+  border: 1px black solid;
+  border-radius: 4px;
+  padding-left: 1%;
+  padding-bottom: 1%;
+  margin-left: 10%;
+  align-items: center;
+  width: 80%;
+  margin-top: 2%;
+  padding-bottom: 1%;
+}
+#partie1 img
+{
+  margin-left: 35%;
+  width: 20%
+}
+#partie2
+{
+  box-shadow: 0px 0px 10px black;
+  border: 1px black solid;
+  border-radius: 4px;
+  padding-left: 1%;
+  padding-bottom: 1%;
+  margin-left: 10%;
+  align-items: center;
+  width: 80%;
+  margin-top: 2%;
+  padding-bottom: 1%;
+}
+#partie2 img
+{
+
+  margin-left: 35%;
+  width: 20%
+}
+#partie3
+{
+  box-shadow: 0px 0px 10px black;
+  border: 1px black solid;
+  border-radius: 4px;
+  padding-left: 1%;
+  padding-bottom: 1%;
+  margin-left: 10%;
+  align-items: center;
+  width: 80%;
+  margin-top: 2%;
+  padding-bottom: 1%;
+}
+#partie3 img
+{
+
+  margin-left: 35%;
+  width: 20%
+}
+

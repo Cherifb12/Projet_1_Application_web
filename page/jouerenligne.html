@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="../enligne.css" type="text/css">
+    <meta charset="UTF-8">
+    <script src="../java.js"></script>
+<title>JOUER EN LIGNE</title>
+</head>
+<body>
+    
+    <div id="entete">
+        <h1 align="center" >Jouer en ligne:</h1>
+     </div>
+    
+    <div id="navigation">
+     <ul>
+        <li> <a href="../acceuil.html"> ACCEUIL </a></li>
+        <li> <a href="../page/presentation.html"> PRESENTATION </a> </li>
+        <li><a href="../page/cours.html"> COURS </a></li>
+        <li><a href="../page/exercices.html">EXERCICES </a></li>
+        <li><a href="../page/partiescelebres.html">PARTIES CELEBRES</a></li>
+     </ul>    
+    </div>
+    <hr>
+    <div id="enligne">
+    
+    <h1> Entrainement en ligne:</h1>
+    <a  href="https://www.flyordie.com/jeu/echecs.html"> Jouer en ligne </a>  
+    <br> 
+    <br> 
+    <br>
+    <!-- <p>Vous pouvez aussi visualiser la vidéo suivante si vous voulez réviser vos cours avant de se lancer dans la pratique:</p>
+    <iframe width="900" height="500" src="https://www.youtube.com/embed/b3_p6pb8YcU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+    </div>
+    <h1> Inscription au prochain tournoi en ligne "veuillez remplir le formulaire ci-dessous":</h1>
+    <div id="formulaire">
+        <tr>
+            <td><label for="civilite">Civilité:</label></td>
+            <td><select id="civilite" onChange="choose()">
+                <option value="male">Monsieur</option> 
+                <option value="female">Madame</option>
+                </select></td>
+        </tr>
+        <br>
+        <tr>
+            <td><label for="Username">Nom Prénom:</label> </td>
+            <td> <input type="text" id="username" size="12" /></td>
+        </tr>
+        <br>
+        <tr>
+            <td><label for="Username">Surnom:</label> </td>
+            <td> <input type="text" id="txtUsername" size="12" /></td>
+        </tr>
+        <br>
+        <tr>
+            <td><label for="Mail">Email:</label></td>
+            <td><input type="email" id="mail" size="30" /></td>
+        </tr>
+        <br>
+        <tr>
+            <td><label for="phonenumber">Téléphone:</label></td>
+            <td><input type="tel" id="phone" size="12" /></td>
+        </tr>
+        <br>
+        <tr>
+            <td><label for="Birthday">Date de naissance: </label></td>
+            <td><input type="date" id="datedenaissance"  size="12" /></td>
+        </tr>
+        <br>
+        <tr>
+            <td><label for="categ">Catégorie:</label></td>
+            <td><select id="categorie" onChange="Calcul()">
+        <option value="8">U8</option>
+        <option value="10">U10</option>
+        <option value="12">U12</option>
+        <option value="14">U14</option>
+        <option value="16">U16</option>
+        <option value="18">U18</option>
+        <option value="20">U20</option>  
+        </select></td>
+        </tr>
+        <br>
+        <tr>
+            <td><label for="elo">Classement élo:</label></td>
+            <td><input type="number" id="elo" size="12" /></td>
+        </tr>
+        <br>
+        <tr>  
+            <td><input type="submit" id="btnSubmit" value="Enregistrer" onclick="validateForm()" />
+
+                <input type="submit" id="btnClear" value="Reinitialiser" onclick="deleteForm()"/>
+            </td>
+        </tr>
+        
+    </div>
+    
+    
+        
+        
+
+  
+
+</body>
+</html>
+</body>
+</html>

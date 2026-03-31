@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="../courstyle.css" type="text/css">   
+    <meta charset="UTF-8">
+    <script src="../java.js"></script>
+
+<title>Cours</title>
+</head>
+<style>
+                .slideshow {
+                    max-width: 800px;
+                }
+</style>
+<body onload="displaySlide();">
+ <div id="feuille">
+    <div id="entete">
+       <h1 align="center" >COURS:</h1>
+    </div>
+   <div id="navigation">
+    <ul>
+        <li> <a href="../acceuil.html"> ACCEUIL </a></li>
+        <li> <a href="../page/presentation.html"> PRESENTATION </a> </li>
+        <li><a href="../page/exercices.html"> EXERCICES </a></li>
+        <li><a href="../page/partiescelebres.html">PARTIES CELEBRES </a></li>
+        <li><a href="../page/jouerenligne.html">JOUER EN LIGNE</a></li>
+    </ul>
+   </div>
+    
+    <div id="ligne">
+       <hr>
+       
+   </div>
+    <div id="titre1">
+         <h2>1- Règles fondamentales pour apprendre les échecs:</h2>
+    </div>
+   
+        <ol>
+            <div id="titre2">
+               <li><h3>Les mouvement des pièces:</h3></li> 
+            </div>
+            
+            <div id="pieces">
+                    <div class="slideshow">
+                        <br>
+                        <div class="slideshow">
+                            <input type="submit" onclick="nextSlide(-1)" value="Previous" >
+                            <div class="slides">
+                                <img src="../img/deplacementdupion.PNG" style="width:30%">
+                            </div>
+                    
+                            <div class="slides">
+                                <img src="../img/deplacementducavalier.PNG" style="width:30%">
+                            </div>
+                    
+                            <div class="slides">
+                                <img src="../img/deplacementdufou.PNG" style="width:30%">
+                            </div>
+                            <div class="slides">
+                                <img src="../img/deplacementdelatour.PNG" style="width:30%">
+                            </div>
+                            <div class="slides">
+                                <img src="../img/deplacementdeladame.PNG" style="width:30%">
+                            </div>
+                            <div class="slides">
+                                <img src="../img/deplacementduroi.PNG" style="width:30%">
+                            </div>
+                               <input type="submit" onclick="nextSlide(1)" value="Next" > 
+                        </div>
+                   
+
+                    </div>
+
+
+
+            </div>
+                   <!--
+
+                     <div id="pion">
+                     <h4> Le pion:</h4> 
+                        <p>Le Pion se déplace d'une case à la fois, excepté lors de sa position initiale où il a alors le choix entre avancer de deux cases en un <br> seul coup, ou d'une seule case. Il ne peut capturer la pièces adverses que diagonnalement. elle a une valeur de 1point.</p>
+                        <img src="../img\deplacementdupion.PNG" alt="déplacement du pion" width="150px" />
+                    </div>
+                    <div id="cavalier">
+                     <h4>  Le cavalier: </h4> 
+                        <p> Il se déplace de deux cases, horizontalement ou verticalement, puis d'une autre case verticalement ou horizontalement, il se déplace en forme de  la lettre « L » majuscule.<br> C'est l'unique pièce capable de sauter par-dessus d'autres pièces. Cette pièce a une valeur de 3points. </p>
+                        <img src="../img\deplacementducavalier.PNG" alt="déplacement du cavalier" width="150px" />
+                    </div>
+                    <div id="fou">
+                     <h4> Le fou: </h4>
+                        <p>Il se déplace d'un nombre indifférent de case, le long des diagonales uniquement sous forme de "X", il ne peut jamais changer de la couleur de la case sur laquelle il a été initialement placé. Cette pièce a une valeur de 3points. </p>
+                        <img src="../img\deplacementdufou.PNG" alt="déplacement du fou" width="150px" />
+                    </div>
+                    
+                    <div id="tour">
+                        <h4> Le tour: </h4>
+                        <p>Elle se déplace horizontalement ou verticalement d'un nombre de cases indifférent, c'est la deuxième pièces la plus puissante. Elle a une valeur de 5 points.</p>                           
+                            <img src="../img\deplacementdelatour.PNG" alt="déplacement de la tour" width="150px" />
+                       </div>
+
+                    <div id="dame">
+                    <h4> La dame: </h4>
+                        <p>Elle se déplace soit horizontalement, soit verticalement, soit diagonalement d'un nombre de cases indifférent,<br> c'est la pièce la plus puissante de l'échiquier. Elle vaut 9point.</p>
+                        <img src="../img\deplacementdeladame.PNG" alt="déplacement de la dame" width="150px" />
+                    </div>
+                    <div id="roi">
+                    <h4> Le roi: </h4>
+                        <p>Le Roi se déplace d'une case à la fois, dans toutes les directions.Il ne peut pas se mettre volontairement dans une position où il peut être pris, et lorsqu'une pièce menace de prendre le Roi, on dit qu'elle fait « échec au Roi ». Le Roi noir et le Roi blanc ne peuvent jamais se retrouver sur des cases adjacentes. </p>
+                        <img src="../img\deplacementduroi.PNG" alt="déplacement du roi" width="150px" /> 
+                    </div> 
+                -->
+            </div>    
+            <div id="regles">
+            <li><h3>Les règles fondamentales:</h3></li>
+                <ul>
+                    <li>Pièce touchée, pièce jouée: c'est pour celà qu'il faut d'abord réflichir avant de toucher une pièce.</li>
+                    <li>Le roque:
+                        <p>C'est un coup particulier afin de rendre la partie plus dynamique et plus vivante et pour mettre le roi à l'abri, il s'agit d'un coup simultané du roi et de la tour (chaque pièce saute sur l'autre). Il en existe deux types "Petit roque": le Roi se déplace de deux cases vers la droite, et la Tour du côté Roi de deux cases vers la gauche, "Grand roque": le Roi se déplace de deux cases vers la gauche et la Tour du côté Dame, de trois cases vers la droite.</p>
+                    <li>La promotion:</li>
+                        <p>Lorsqu'un Pion, après avoir traversé tout l'échiquier, arrive sur la dernière rangée opposée, il se transforme en la pièce de son choix (Dame, Tour, Fou ou Cavalier).</p>
+                    <li>La prise en passant:</li>
+                        <p>Si un pion se trouve placé sur sa cinquième rangée lorsque le Pion ennemi avance de deux cases il est possible de le capturer diagonalement. </p>
+                    <li>L'échec:</li>
+                        <p>Lorsqu’un Roi est attaqué par une pièce adverse, on dit qu’il est en échec. Un joueur n’a pas le droit de laisser son Roi en échec. Un joueur n’a pas le droit de déplacer son Roi sur une case où il serait en échec.</p>
+                    <li>L'échec et mat:</li>
+                        <p>Le but du jeu est de mettre le Roi du joueur adverse en échec de telle façon que l’échec ne puisse pas être paré: on dit que ce joueur est échec et mat.</p>
+                </ul> 
+            </li>
+            </div>   
+            
+        </ol>
+    
+
+    <div id="notation">
+        <h2>2-La notation des parties: </h2>
+        <p>Les colonnes de l’échiquier sont indiquées par une lettre de a à h, et les rangées numérotées par un chiffre de 1 à 8. Chaque case peut ainsi être repérée par un couple (lettre, chiffre). Au début de la partie, les pièces blanches occupent les rangées 1 et 2, les pièces noires les rangées 7 et 8. Pour le nom de la case d'arrivée on la note en lettre minuscule et la pièce joué est notée en majuscle: "R" pour roi, "D"pour dame, "T" pour la tour, "F" pour le fou, "C" pour le cavalier, pour le pion on ne note que la case d'arrivée.</p>
+
+    </div>
+<br>
+<br>
+
+    <div id="ouvertures">
+        <h2>3-Les ouvertures:</H2>
+            <div id="ouverture1">
+                <h3>a- Ouverture Ruy Lopez (Espagnole):</h3>
+                <p>L'une des ouvertures les plus populaire au monde des échecs spécialement pour les débutants. Celà donne plus d'attaque et beaucoup d'espace pour les deux joueurs. </p>
+                <img src="../img/01-ouverture-echecs-ruy-lopez.jpg" alt="ouverture1" width="250px" />
+                <table border="4">
+                 <tr>
+                  <td>1.e4</td>
+                  <td>1.e5</td>
+                 </tr>
+                  <td>2.Cf3</td>
+                  <td>2.Cc6</td>
+                 <tr>
+                  <td>3.Fc4</td>
+                  <td> </td>
+                 </tr>
+                </table>
+            </div>
+            
+                <div id="ouverture2">
+                    <h3>b- Défense sicilienne:</h3>
+                <p>c'est une ouverture utile pour les pièces noires, défense agressive qui enpêche le développement libre des blancs.</p>
+                <img src="../img/02-defense-sicilienne.jpg" alt="ouverture2" width="250px" />
+                <table border="4">
+                  <tr>
+                    <td>1.e4</td>
+                    <td>1.c5</td>
+                  </tr>
+                </table>
+                </div>
+            
+
+            <div id="ouverture3">
+                <h3>c- Défense française:</h3>
+                <p>Elle est une autre réponse pour le coup 'e4' qui est une défense passive. Les noirs ont des idées pour les coups futurs et ouvre pour le fou du côté du Roi  </p>
+                <img src="../img\03-defense-francaise.jpg" alt="ouverture3" width="250px" />
+                <table border="4">
+                  <tr>
+                    <td>1.e4</td>
+                    <td>1.e6</td>
+                  </tr>
+                  <tr>
+                    <td>2.d4</td>
+                    <td>2.d5</td>
+                  </tr>
+                </table>
+            </div>
+            
+
+            <div id="ouverture4">
+                <h3>d- Défense scandinave:</h3>
+                <p>l'une des plus anciennes ouvertures dans l'histoire, elle est efficace pour jouer contre un bon adversaire, elle est bonne pour les noirs. </p>
+                <img src="../img\07-defense-scandinave.jpg" alt="ouverture4" width="250px" />
+                <table border="4">
+                  <tr>
+                     <td>1.d4</td>
+                     <td>1.d5</td>
+                  </tr>
+                 <tr>
+                    <td>2.exd5</td>
+                    <td>2.Dxd5</td>
+                 </tr>
+        
+                </table>
+            </div>
+            
+            <div id="ouverture5">
+                <h3>e- Gambit dame:</h3>
+                <p>Elle fait partie des débuts fermés et occupe à lui seul pratiquement la totalité du volume des cases d. </p>
+                <img src="../img\gambit-dame.png" alt="ouverture4" width="250px" />
+                <table border="4>">
+                 <tr>
+                    <td>1.d4</td>
+                    <td>1.d5</td>
+                 </tr>
+                 <tr>
+                    <td>2.c4</td>
+                    <td> </td>
+                 </tr>
+                </table>
+
+            </div>
+            
+        
+
+    </div>
+    
+
+    
+ </div>    
+
+</body>
+</html>
